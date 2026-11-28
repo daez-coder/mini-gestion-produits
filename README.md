@@ -71,3 +71,16 @@ This project was created to practice PHP, PDO, MySQL, and CRUD application devel
 Daez
 
 GitHub: https://github.com/daez-coder
+
+
+## Screenshots
+
+### Product List
+![Product List](assets/images/products-list.png)
+
+### Add Product
+![Add Product](assets/images/add-product.png)
+
+### Edit Product
+![Edit Product](assets/images/edit-product.png)
+
